@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>e-FILING CENTRE Payment</title>
+</head>
+<body style="margin:0;padding:0;font-family:Arial,sans-serif;background:#667eea">
+<div style="max-width:500px;margin:0 auto;background:#fff;min-height:100vh">
+<div style="background:#667eea;color:#fff;padding:25px;text-align:center">
+<h1 style="margin:0;font-size:22px">💳 e-FILING CENTRE</h1>
+<p style="margin:8px 0 0;font-size:14px">Payment Options</p>
+</div>
+
+<div style="padding:20px">
+<div style="display:flex;gap:10px;margin-bottom:20px">
+<button id="b1" style="flex:1;padding:15px 8px;background:#667eea;color:#fff;border:none;border-radius:10px;font-size:14px;cursor:pointer">📱<br>UPI</button>
+<button id="b2" style="flex:1;padding:15px 8px;background:#f0f0f0;color:#333;border:none;border-radius:10px;font-size:14px;cursor:pointer">📷<br>QR</button>
+<button id="b3" style="flex:1;padding:15px 8px;background:#f0f0f0;color:#333;border:none;border-radius:10px;font-size:14px;cursor:pointer">🏦<br>Bank</button>
+</div>
+
+<div id="p1" style="display:block">
+<a href="upi://pay?pa=9598795977@upi&pn=E-FILING CENTRE&cu=INR" style="display:block;background:#667eea;color:#fff;padding:18px;text-align:center;text-decoration:none;border-radius:10px;font-size:16px;font-weight:600;margin-bottom:15px">👉 Pay via UPI</a>
+<p style="text-align:center;color:#666;font-size:14px;margin:0">Google Pay • PhonePe • Paytm</p>
+</div>
+
+<div id="p2" style="display:none;text-align:center;background:#f5f5f5;padding:25px;border-radius:10px">
+<div style="background:#fff;padding:20px;border-radius:10px;display:inline-block">
+<div style="font-size:100px;margin:0">📱</div>
+<p style="margin:15px 0 5px;font-weight:bold;font-size:16px">9598795977@upi</p>
+<p style="margin:5px 0;color:#666;font-size:13px">efilingcentres@okicici</p>
+<p style="margin:15px 0 0;color:#999;font-size:12px">किसी भी UPI App से स्कैन करें</p>
+</div>
+</div>
+
+<div id="p3" style="display:none;background:#f5f5f5;padding:15px;border-radius:10px">
+<div style="padding:12px 0;border-bottom:1px solid #ddd;display:flex;justify-content:space-between;align-items:center;gap:10px">
+<span style="font-size:13px"><b>Account Name:</b><br>E-FILING CENTRE</span>
+<button onclick="cp('E-FILING CENTRE')" style="background:#667eea;color:#fff;border:none;padding:8px 12px;border-radius:6px;font-size:12px;cursor:pointer;white-space:nowrap">Copy</button>
+</div>
+<div style="padding:12px 0;border-bottom:1px solid #ddd;display:flex;justify-content:space-between;align-items:center;gap:10px">
+<span style="font-size:13px"><b>Bank:</b> SBI</span>
+<button onclick="cp('SBI')" style="background:#667eea;color:#fff;border:none;padding:8px 12px;border-radius:6px;font-size:12px;cursor:pointer">Copy</button>
+</div>
+<div style="padding:12px 0;border-bottom:1px solid #ddd;display:flex;justify-content:space-between;align-items:center;gap:10px">
+<span style="font-size:13px"><b>Account No:</b><br>37861349640</span>
+<button onclick="cp('37861349640')" style="background:#667eea;color:#fff;border:none;padding:8px 12px;border-radius:6px;font-size:12px;cursor:pointer;white-space:nowrap">Copy</button>
+</div>
+<div style="padding:12px 0;border-bottom:1px solid #ddd;display:flex;justify-content:space-between;align-items:center;gap:10px">
+<span style="font-size:13px"><b>IFSC Code:</b><br>SBIN0012827</span>
+<button onclick="cp('SBIN0012827')" style="background:#667eea;color:#fff;border:none;padding:8px 12px;border-radius:6px;font-size:12px;cursor:pointer;white-space:nowrap">Copy</button>
+</div>
+<div style="padding:12px 0;display:flex;justify-content:space-between;align-items:center;gap:10px">
+<span style="font-size:13px"><b>Branch:</b><br>Station Road, Sitapur</span>
+<button onclick="cp('Station Road, Sitapur')" style="background:#667eea;color:#fff;border:none;padding:8px 12px;border-radius:6px;font-size:12px;cursor:pointer;white-space:nowrap">Copy</button>
+</div>
+</div>
+
+<div style="background:#fff3cd;padding:20px;border-radius:10px;margin-top:25px;text-align:center">
+<h3 style="margin:0 0 15px;font-size:16px;color:#856404">📸 Payment Screenshot</h3>
+<input type="file" id="fi" accept="image/*" style="display:none">
+<button id="ub" style="background:#fff;border:2px dashed #999;padding:25px;border-radius:10px;width:100%;font-size:14px;cursor:pointer;color:#666">📁 Click to Select Screenshot</button>
+<div id="fn" style="display:none;margin-top:12px;padding:10px;background:#d1ecf1;border-radius:6px;color:#004085;font-size:13px"></div>
+<button id="wb" style="display:none;background:#25D366;color:#fff;border:none;padding:12px;border-radius:8px;width:100%;margin-top:12px;font-size:15px;font-weight:600;cursor:pointer">📱 Send to WhatsApp</button>
+</div>
+</div>
+
+<div style="background:#f5f5f5;padding:20px;text-align:center;font-size:14px;color:#666">
+<p style="margin:0 0 8px">WhatsApp पर सीधे संपर्क करें:</p>
+<a href="https://wa.me/919026995119" style="color:#25D366;font-weight:600;text-decoration:none;font-size:16px">📱 9026995119</a>
+<p style="margin:15px 0 0;font-size:13px">🙏 आपके विश्वास के लिए धन्यवाद</p>
+</div>
+</div>
+
+<div id="ms" style="display:none;position:fixed;top:20px;right:20px;background:#4caf50;color:#fff;padding:12px 20px;border-radius:8px;font-size:14px;z-index:1000;box-shadow:0 4px 12px rgba(0,0,0,0.3)">Copied ✓</div>
+
+<script>
+var b1=document.getElementById('b1');
+var b2=document.getElementById('b2');
+var b3=document.getElementById('b3');
+var p1=document.getElementById('p1');
+var p2=document.getElementById('p2');
+var p3=document.getElementById('p3');
+
+function resetTabs(){
+b1.style.background='#f0f0f0';b1.style.color='#333';
+b2.style.background='#f0f0f0';b2.style.color='#333';
+b3.style.background='#f0f0f0';b3.style.color='#333';
+p1.style.display='none';
+p2.style.display='none';
+p3.style.display='none';
+}
+
+b1.onclick=function(){
+resetTabs();
+this.style.background='#667eea';
+this.style.color='#fff';
+p1.style.display='block';
+};
+
+b2.onclick=function(){
+resetTabs();
+this.style.background='#667eea';
+this.style.color='#fff';
+p2.style.display='block';
+};
+
+b3.onclick=function(){
+resetTabs();
+this.style.background='#667eea';
+this.style.color='#fff';
+p3.style.display='block';
+};
+
+function cp(txt){
+var t=document.createElement('textarea');
+t.value=txt;
+t.style.position='fixed';
+t.style.opacity='0';
+document.body.appendChild(t);
+t.select();
+document.execCommand('copy');
+document.body.removeChild(t);
+var m=document.getElementById('ms');
+m.style.display='block';
+setTimeout(function(){m.style.display='none'},2000);
+}
+
+document.getElementById('ub').onclick=function(){
+document.getElementById('fi').click();
+};
+
+document.getElementById('fi').onchange=function(e){
+var f=e.target.files[0];
+if(f){
+document.getElementById('fn').textContent='✓ Selected: '+f.name;
+document.getElementById('fn').style.display='block';
+document.getElementById('wb').style.display='block';
+}
+};
+
+document.getElementById('wb').onclick=function(){
+window.open('https://wa.me/919026995119?text='+encodeURIComponent('नमस्ते, मैंने payment कर दिया है। कृपया confirm करें।'));
+};
+</script>
+</body>
+</html>
